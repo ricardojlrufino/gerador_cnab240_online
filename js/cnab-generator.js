@@ -60,12 +60,12 @@ class CNAB240Generator {
             '1' + // 143: Código remessa (1 = remessa)
             this.formatarData(now, 'DDMMAAAA') + // 144-151: Data de geração
             this.formatarHora(now) + // 152-157: Hora de geração
-            padLeft(this.sequencial.toString(), 6, '0') + // 158-163: Número sequencial
-            '107' + // 164-166: Versão do layout
-            padLeft('01600', 5, '0') + // 167-171: Densidade
-            pad('', 20) + // 172-191: Reservado banco
-            pad('', 20) + // 192-211: Reservado empresa
-            pad('', 29); // 212-240: Uso exclusivo FEBRABAN
+            padLeft(this.sequencial.toString(), 7, '0') + // 158-164: Número sequencial (7 dígitos)
+            '001' + // 165-167: Versão do layout
+            padLeft('01600', 5, '0') + // 168-172: Densidade
+            pad('', 20) + // 173-192: Reservado banco
+            pad('', 20) + // 193-212: Reservado empresa
+            pad('', 28); // 213-240: Uso exclusivo FEBRABAN
 
         this.linhas.push(linha);
     }

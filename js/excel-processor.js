@@ -159,11 +159,10 @@ function baixarArquivoCNAB() {
     a.href = url;
 
     // Gerar nome do arquivo no padrão: CI240_001_XXXXXXX.REM
-    // CI240 = CNAB Inter 240
     // 001 = Versão do layout
     // XXXXXXX = Número sequencial (7 dígitos) baseado em timestamp
     const numeroSequencial = window.numeroSequencialRemessa || gerarNumeroSequencial();
-    a.download = `CI240_001_${numeroSequencial}.REM`;
+    a.download = `CNAB240_001_${numeroSequencial}.REM`;
 
     document.body.appendChild(a);
     a.click();
